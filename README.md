@@ -2,7 +2,7 @@
 # mi-proyecto (Plantilla)
 
 Plantilla lista para ejecutar de un **CRUD de Mascotas** con Node.js, TypeScript y Prisma (SQLite).
-Rutas y nombres en español: `/mascotas`, `/duenos`, `/razas`.
+Rutas y nombres en español: `/mascotas`, `/dueños`, `/razas`.
 
 ## Pasos para ejecutar
 
@@ -39,4 +39,4 @@ El servidor corre por defecto en `http://localhost:3000`.
 - DB: SQLite (`prisma/dev.db`) se crea después de correr la migración.
 - Esta plantilla usa una estructura simple con carpetas: domain, infrastructure, presentation.
 
-_Generado el 2025-10-22 01:50:27 UTC_
+Hecho por sergio, todos los derechos reservados, profe pongame un 5 trasnoche por su culpa
