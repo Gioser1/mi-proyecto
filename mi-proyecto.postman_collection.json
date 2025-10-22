@@ -1,0 +1,99 @@
+{
+  "info": {
+    "name": "mi-proyecto - colección",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Colección para probar la API mi-proyecto (importar en Postman)."
+  },
+  "item": [
+    {
+      "name": "Crear dueño",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Juan\",\"email\":\"juan@example.com\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/duenos",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "duenos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear raza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Labrador\",\"especie\":\"Perro\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/razas",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "razas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear mascota",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Firulais\",\"duenoId\":1,\"razaId\":1}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/mascotas",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "mascotas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar mascotas",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/mascotas",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "mascotas"
+          ]
+        }
+      }
+    }
+  ]
+}

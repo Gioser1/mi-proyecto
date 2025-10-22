@@ -1,0 +1,42 @@
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Dueno {
+  id        Int     @id @default(autoincrement())
+  nombre    String
+  email     String  @unique
+  telefono  String?
+  mascotas  Mascota[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Raza {
+  id        Int     @id @default(autoincrement())
+  nombre    String
+  especie   String
+  mascotas  Mascota[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Mascota {
+  id            Int      @id @default(autoincrement())
+  nombre        String
+  fechaNacimiento DateTime?
+  sexo          String?   // "M" | "F"
+  peso          Float?
+  duenoId       Int
+  razaId        Int
+  dueno         Dueno     @relation(fields: [duenoId], references: [id], onDelete: Cascade)
+  raza          Raza      @relation(fields: [razaId], references: [id], onDelete: Restrict)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
